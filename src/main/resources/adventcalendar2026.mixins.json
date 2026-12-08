@@ -4,6 +4,7 @@
   "package": "yuuki1293.adventcalendar2026.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "CraftingMenuMixin"
   ],
   "client": [
   ],
